@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>可怜的社畜_职场打工人自愈指南_加班焦虑减压</title>
+<meta name="description" content="可怜的社畜品牌官网，聚焦职场打工人真实处境，提供加班焦虑自愈方法、通勤减压好物与打工人情绪陪伴内容。">
+<meta name="keywords" content="可怜的社畜,职场打工人,加班焦虑,打工人自愈">
+<meta property="og:title" content="可怜的社畜_职场打工人自愈指南">
+<meta property="og:description" content="为每一个可怜的社畜提供情绪陪伴、减压工具与生活自愈方案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-deep:#1f4f4b;
+  --accent:#e08a5b;
+  --accent-soft:#f7d9c6;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5c5a;
+  --bg:#f4f7f6;
+  --card:#ffffff;
+  --line:#d7e2e0;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,79,75,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{padding-left:1.1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 顶栏 */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(244,247,246,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:.25rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:600;transition:.22s}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e3eeec;color:var(--brand-deep)}
+.nav-toggle{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer}
+.nav-toggle:hover{background:var(--brand-deep)}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eaf2f0 0%,#f4f7f6 55%,#fdf1e8 100%)}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:clamp(2.5rem,6vw,4.5rem) 0}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#a4542a;font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;color:var(--brand-deep);letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:1.03rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:34em}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:0;cursor:pointer;transition:.22s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,106,.32)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:#eef5f4}
+.hero-figure{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;bottom:1rem;left:1rem;background:rgba(255,255,255,.94);border-radius:14px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);box-shadow:var(--shadow)}
+
+/* 数据条 */
+.stats{background:var(--brand-deep);color:#eaf2f0}
+.stats-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0;text-align:center}
+.stat-num{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#fff;display:block}
+.stat-label{font-size:.84rem;opacity:.85}
+
+/* 通用 section */
+section{padding:clamp(2.5rem,5vw,4rem) 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.4rem 0 .6rem;color:var(--brand-deep)}
+.sec-head p{color:var(--ink-soft);margin:0}
+.tag{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4d0}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.06rem;margin:.2rem 0 .5rem;color:var(--ink);line-height:1.45}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1}
+.meta{font-size:.78rem;color:#7c8f8d;display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.5rem}
+
+/* 互动小控件 */
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.6rem}
+.chip{display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;font-weight:700;background:#eef5f4;color:var(--brand-deep);border:1px solid transparent;border-radius:999px;padding:.35rem .75rem;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{background:#dcebe9}
+.chip.active{background:var(--accent-soft);color:#a4542a;border-color:#eab893}
+.chip[data-fav].active{background:#ffe8dc;color:#b0501f}
+
+/* 筛选与搜索 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;flex:1;min-width:220px;max-width:340px;background:#fff;border:1px solid var(--line);border-radius:999px;overflow:hidden;box-shadow:0 2px 10px rgba(31,79,75,.05)}
+.search-box input{flex:1;border:0;padding:.65rem 1rem;font-size:.92rem;font-family:inherit;outline:none;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;padding:0 1rem;cursor:pointer;font-size:.88rem;font-weight:700;font-family:inherit}
+.filters{display:flex;gap:.45rem;flex-wrap:wrap}
+.filter-btn{font-size:.84rem;font-weight:700;border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.42rem .9rem;cursor:pointer;transition:.2s;font-family:inherit}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 内容两栏 */
+.split{display:grid;grid-template-columns:1.4fr .9fr;gap:2.2rem;align-items:start}
+.article h3{margin-top:1.6rem;font-size:1.15rem;color:var(--brand-deep)}
+.article p{color:var(--ink-soft);margin:.6rem 0}
+.pullquote{border-left:4px solid var(--accent);background:#fff;border-radius:0 14px 14px 0;padding:1rem 1.2rem;margin:1.4rem 0;color:var(--ink);font-weight:600;box-shadow:var(--shadow)}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-bottom:1.2rem}
+.side-card h4{margin:.1rem 0 .6rem;font-size:.98rem;color:var(--brand-deep)}
+.side-card p,.side-card li{font-size:.9rem;color:var(--ink-soft)}
+.side-thumb img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;margin-bottom:.7rem}
+
+/* 步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;transition:.25s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;top:-.7rem;left:1.1rem;background:var(--accent);color:#fff;font-size:.8rem;font-weight:800;padding:.1rem .55rem;border-radius:999px}
+.step h3{font-size:1rem;margin:1rem 0 .45rem;color:var(--brand-deep)}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* 评价 */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.quote{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;position:relative}
+.quote p{font-size:.94rem;color:var(--ink-soft);margin:0 0 1rem}
+.who{display:flex;align-items:center;gap:.7rem}
+.who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.who b{font-size:.9rem;color:var(--ink);display:block}
+.who span{font-size:.78rem;color:#7c8f8d}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit}
+.faq-q:hover{background:#f2f8f7}
+.faq-q .ic{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a-inner{padding:0 1.2rem 1.1rem}
+
+/* 订阅 */
+.cta{background:linear-gradient(135deg,var(--brand-deep),#2f6f6a);color:#eaf2f0;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.5vw,1.9rem);margin:0 0 .6rem}
+.cta p{opacity:.9;margin:0}
+.form{display:flex;gap:.6rem;flex-wrap:wrap}
+.form input{flex:1;min-width:180px;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;padding:.75rem 1.1rem;font-family:inherit;font-size:.92rem}
+.form input::placeholder{color:rgba(255,255,255,.65)}
+.form input:focus{outline:2px solid var(--accent-soft);background:rgba(255,255,255,.18)}
+.msg{font-size:.85rem;margin-top:.6rem;min-height:1.4em;color:var(--accent-soft)}
+
+/* toast & 回到顶部 */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;z-index:100;transition:transform .3s ease;box-shadow:var(--shadow)}
+.toast.show{transform:translate(-50%,0)}
+.totop{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep)}
+
+/* 页脚 */
+footer{background:#16302e;color:#b9cdca;padding:3rem 0 1.5rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;margin:.4rem 0;opacity:.86}
+footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer li{margin:.4rem 0}
+footer a{color:#b9cdca}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.8rem;opacity:.72;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .stats-inner{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{position:absolute;left:4vw;right:4vw;top:64px;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.6rem;box-shadow:var(--shadow);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.7rem .9rem}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .stats-inner{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"可怜的社畜",
+      "url":"https://example.com/",
+      "description":"面向职场打工人的情绪陪伴与减压自愈品牌，围绕加班焦虑、通勤疲惫与工位生活提供实用方案。",
+      "foundingDate":"2021-05-20",
+      "areaServed":"CN"
+    },
+    {
+      "@type":"WebSite",
+      "name":"可怜的社畜",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">可怜的<span>社畜</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#situation">现状</a></li>
+        <li><a href="#tools">自愈工具</a></li>
+        <li><a href="#method">四步法</a></li>
+        <li><a href="#voices">社畜说</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#join">加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">为每一个可怜社畜准备</span>
+        <h1>可怜的社畜，也值得被好好对待一次</h1>
+        <p class="lead">我们不做鸡汤，也不催你“再努力一点”。这里的每一份内容都来自真实的打卡夜、挤过的地铁和改到第七版的方案，帮你把加班焦虑拆小、把通勤时间还给生活、把工位重新变成自己的地方。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#tools">查看自愈工具</a>
+          <a class="btn btn-ghost" href="#method">从四步法开始</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="深夜办公桌前仍在加班的社畜打开台灯整理文件" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">今日陪你：23:41 仍在线的你</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="品牌数据">
+    <div class="container stats-inner">
+      <div><span class="stat-num">86,400</span><span class="stat-label">位社畜订阅了情绪周报</span></div>
+      <div><span class="stat-num">127</span><span class="stat-label">篇加班焦虑拆解实录</span></div>
+      <div><span class="stat-num">4.9</span><span class="stat-label">自愈计划平均评分</span></div>
+      <div><span class="stat-num">312</span><span class="stat-label">个城市通勤减压方案</span></div>
+    </div>
+  </div>
+
+  <section id="situation">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Situation</span>
+        <h2>当社畜成为一种日常，问题出在哪里</h2>
+        <p>加班、临时改需求、地铁末班车、群里永远亮着的红点——这不是某一个人的失序，而是一整套节奏在挤压生活。我们先把这些处境说清楚，再谈怎么松绑。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="办公室深夜灯光下仍在赶工的社畜与堆叠的文件" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>职场观察</span><span>2026-11-28</span></div>
+            <h3>下班时间被吞掉，是社畜最隐秘的损耗</h3>
+            <p>真正让人疲惫的往往不是工作时长，而是“随时待命”的心智能耗。当过零点仍要为群消息做好准备，大脑就没有真正下班的时刻，第二天自然靠咖啡续命。</p>
+            <p>我们整理了一组自查问句，帮助你区分“今天必须加班”和“只是怕被觉得不配合”。把边界说出口，比硬撑更能保护长久的职业状态。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="清晨地铁站台上等待通勤列车的社畜人群" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>通勤现场</span><span>2026-11-21</span></div>
+            <h3>通勤三小时，社畜的情绪在车厢里被反复碾压</h3>
+            <p>最拥挤的那一段，人连抬手看表都困难。通勤不是空白时间，而是情绪被压缩的容器。与其逼自己听网课，不如把这段路交给留白——发呆、听一首歌、看一眼窗外，都是合法休息。</p>
+            <p>我们采访了 312 位跨城通勤的社畜，他们最有效的减压方式出奇朴素：提前一站下车走十分钟，或者给明天的自己留一句鼓励的便签。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="开放式办公室工位上忙碌的职场打工人" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>工位生活</span><span>2026-11-14</span></div>
+            <h3>工位太乱，社畜的心态会先崩一步</h3>
+            <p>桌面上的外卖盒、三个水杯和永远找不到的充电线，会在无形中提醒你“事情没做完”。把工位收拾成只保留当下任务的样子，是成本最低的情绪整理。</p>
+            <p>建议每天离开前留出三分钟做收尾：清空杯具、归位文具、写一张明日三件事的便签，让第二天的你少一点对抗感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="团队成员围坐讨论方案，社畜在会议中略显疲惫" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>沟通损耗</span><span>2026-11-07</span></div>
+            <h3>无意义会议榨干社畜的下午</h3>
+            <p>当一场会既没有明确议题，也没有决策动作，它消耗的是所有人对工作的热情。学会在会前拿到议程、会中记录结论、会后确认负责人，是社畜的自救技能。</p>
+            <p>如果确实缺席不了，试着把会议当成观察练习：记下真正推动项目的那三句话，剩下的时间用于恢复呼吸节奏。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Self-care Tools</span>
+        <h2>给可怜社畜的自愈工具箱</h2>
+        <p>按你的处境筛选：加班夜、通勤路、午休十分钟、周末补觉。每一件都经过真实使用验证，点击爱心可以收藏，支持搜索关键词快速定位。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索自愈工具，如：午休、肩颈、通勤" aria-label="搜索自愈工具">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="filters" role="group" aria-label="分类筛选">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="加班">加班夜</button>
+          <button class="filter-btn" data-filter="通勤">通勤路</button>
+          <button class="filter-btn" data-filter="午休">午休十分钟</button>
+          <button class="filter-btn" data-filter="周末">周末补觉</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="toolGrid">
+        <article class="card" data-cat="加班" data-title="三分钟呼吸复位法">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70" alt="加班间隙社畜闭眼做深呼吸放松" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>加班夜</span></div>
+            <h3>三分钟呼吸复位法</h3>
+            <p>面对临时加急的需求，先坐下，4 秒吸气、6 秒呼气，做满三轮。心跳慢下来之后，方案会清晰很多。</p>
+            <div class="card-actions">
+              <button class="chip" data-like><span class="ic">♥</span> 有用 <b>328</b></button>
+              <button class="chip" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="通勤" data-title="地铁上的单曲循环仪式">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="社畜在地铁通勤时戴着耳机听音乐放松" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>通勤路</span></div>
+            <h3>地铁上的单曲循环仪式</h3>
+            <p>固定一首专属下班曲，戴上耳机就等于切换状态。到站前不刷工作群，是给社畜一天的体面收尾。</p>
+            <div class="card-actions">
+              <button class="chip" data-like><span class="ic">♥</span> 有用 <b>512</b></button>
+              <button class="chip" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="午休" data-title="午休十分钟肩颈放松">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=70" alt="职场打工人午休时间在工位旁做肩颈拉伸" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>午休十分钟</span></div>
+            <h3>午休十分钟肩颈放松</h3>
+            <p>低头族社畜的通病是肩颈僵硬。靠墙贴背、缓慢转头、抬臂画圈，十分钟就能把紧绷感松开一层。</p>
+            <div class="card-actions">
+              <button class="chip" data-like><span class="ic">♥</span> 有用 <b>274</b></button>
+              <button class="chip" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="周末" data-title="周末补觉不报复性熬夜">
+          <img src="https://images.unsplash.com/photo-1520206183501-b80df61043c2?auto=format&fit=crop&w=800&q=70" alt="周末清晨社畜在窗帘透光中安心补觉" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>周末补觉</span></div>
+            <h3>周末补觉不报复性熬夜</h3>
+            <p>熬夜刷手机并不会追回时间，只会让周一更难受。把补觉集中在午后小睡，晚上照常睡，节奏才稳得住。</p>
+            <div class="card-actions">
+              <button class="chip" data-like><span class="ic">♥</span> 有用 <b>189</b></button>
+              <button class="chip" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="加班" data-title="工位微光与护眼灯">
+          <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=70" alt="社畜在加班夜晚使用柔和灯光的桌面护眼灯" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>加班夜</span></div>
+            <h3>工位微光与护眼灯</h3>
+            <p>顶灯过亮会加剧加班时的烦躁。换一盏暖色护眼灯，把注意力收回到眼前这一小块区域，疲惫感会明显下降。</p>
+            <div class="card-actions">
+              <button class="chip" data-like><span class="ic">♥</span> 有用 <b>143</b></button>
+              <button class="chip" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="通勤" data-title="提前一站下车步行">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="社畜在傍晚街边步行回家放松心情" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <div class="meta"><span>通勤路</span></div>
+            <h3>提前一站下车步行</h3>
+            <p>从地下回到地面，让风穿过外套。十分钟的步行是社畜最便宜的转换开关，把工位留在身后，体温回到自己身上。</p>
+            <div class="card-actions">
+              <button class="chip" data-like><span class="ic">♥</span> 有用 <b>236</b></button>
+              <button class="chip" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的社畜自愈工具，换一个关键词试试：加班、通勤、午休、周末。</p>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Method</span>
+        <h2>社畜自愈四步法：把失控的一天拆成可完成的小事</h2>
+        <p>这是我们在 2026 年整理的轻量方法，不需要额外工具，也不需要请假。每一步都能在工位或通勤路上完成。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先说清代价</h3>
+          <p>把“我必须完成”改成“我为此要付出什么”。当代价被写出来，社畜才有机会判断这件事是否值得今晚熬夜。</p>
+        </div>
+        <div class="step">
+          <h3>切到最小动作</h3>
+          <p>不要面对一整份方案，只面对“打开文档写三行”。最小的起步动作能大幅降低加班时的心理阻力。</p>
+        </div>
+        <div class="step">
+          <h3>设置收工信号</h3>
+          <p>关电脑、倒空水杯、写下明日清单。固定的收工信号会告诉身体：今天到这儿了，允许自己停下。</p>
+        </div>
+        <div class="step">
+          <h3>留一件像生活的事</h3>
+          <p>哪怕只是洗个热水澡、看十分钟窗外，或给朋友回一条语音。让可怜的社畜在一天里保留一点不为工作的部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Voices</span>
+        <h2>社畜说：我们是怎么一点点缓过来的</h2>
+        <p>来自订阅者投稿的真实片段，他们用自己的方式回答了同一个问题：在疲惫的日常里，怎样对自己好一些。</p>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <p>“以前觉得周末补觉是堕落，现在会理直气壮睡到十点。醒来煮一碗面，竟然觉得生活还是我的。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="投稿者小林的头像" loading="lazy" width="88" height="88">
+            <div><b>小林</b><span>产品运营 · 深圳</span></div>
+          </div>
+        </div>
+        <div class="quote">
+          <p>“我把工作群设成消息免打扰，十点以后不再主动看。第二天效率没降，反而没那么想离职了。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="投稿者阿May的头像" loading="lazy" width="88" height="88">
+            <div><b>阿 May</b><span>设计师 · 上海</span></div>
+          </div>
+        </div>
+        <div class="quote">
+          <p>“学会在会议上说‘我需要先确认一下’，没那么丢人。社畜也可以有缓冲区。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="投稿者周师傅的头像" loading="lazy" width="88" height="88">
+            <div><b>周师傅</b><span>项目执行 · 杭州</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container split">
+      <article class="article">
+        <span class="tag">Insight</span>
+        <h2 style="margin:.4rem 0 .8rem;color:var(--brand-deep)">可怜的社畜，需要的是被理解的节奏</h2>
+        <p>我们谈论可怜的社畜，并不是为了给疲惫找借口。真实的情况是，很多职场人每天在通勤、会议、改稿和临时需求之间反复切换，情绪来不及沉淀就被推到下一个任务里。于是加班之后的那根弦越绷越紧，任何一个小小的催促都可能成为压垮状态的最后一根稻草。</p>
+        <p>所以自愈的第一步并非“振作”，而是承认节奏出了问题。当一位社畜愿意在凌晨一点对自己说“今天先这样”，这其实是相当成熟的能力——它意味着你没有被任务定义，而是仍然保有判断。</p>
+        <div class="pullquote">“不是所有疲惫都需要被治愈，有些只需要被允许存在。”</div>
+        <h3>把加班焦虑拆开看</h3>
+        <p>加班焦虑常由三层叠加而成：任务本身的不确定、对评价的担忧，以及身体长期缺乏恢复。处理这三层的顺序很重要，先恢复身体，再处理任务，最后才谈沟通。很多社畜直接跳到最难的沟通环节，结果越谈越累。</p>
+        <p>我们建议从最具体的小动作开始：喝一杯温水、把灯调暗一点、肩膀放松下来。身体的松开会反过来给情绪留出空间，接下来再去看那份让人头疼的方案，往往就没那么可怕。</p>
+        <h3>让通勤变成缓冲带</h3>
+        <p>通勤是一个容易被忽略的宝藏时段。它天然隔开了家和工位，只要不在这一段继续回复工作消息，它就能成为社畜一天中难得的缓冲带。我们记录过 312 个城市的通勤方案，最有效的往往不是效率工具，而是一段有意识地放空。</p>
+        <p>如果你每天需要挤地铁，可以试着在进站前深呼吸三次；如果骑车或开车，把某段路留给喜欢的播客。让身体重复一个动作，把注意力拉回自己，而不是整天漂在待办清单上。</p>
+        <h3>给周末留一个不被安排的半天</h3>
+        <p>社畜的周末最容易被补觉、家务和临时加班瓜分。刻意留出半天什么都不安排，是很多订阅者反馈最有效的恢复方式。这半天不需要有意义，发呆、散步、整理书架，都算。</p>
+        <p>我们并不主张彻底躺平，也不鼓励无休止地拼命。聪明的社畜明白，工作之外的生活不是奖励，而是维持长期运转的必要部分。</p>
+      </article>
+
+      <aside aria-label="延伸阅读">
+        <div class="side-card side-thumb">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="社畜在工位旁喝一杯热咖啡短暂休息" loading="lazy" width="700" height="394">
+          <h4>今日小贴士</h4>
+          <p>下午三点是最容易崩溃的时段，别硬扛。站起来接杯水、看看远处，两分钟后情绪会缓一截。</p>
+        </div>
+        <div class="side-card">
+          <h4>延伸阅读</h4>
+          <ul>
+            <li><a href="#situation">面对临时加需求，社畜如何留出余地</a></li>
+            <li><a href="#tools">工位收纳清单：只留下今天要用的东西</a></li>
+            <li><a href="#method">四步法：把失控的一天拆小</a></li>
+            <li><a href="#faq">常见的加班焦虑问答</a></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h4>本周关键词</h4>
+          <p>边界感 · 睡眠恢复 · 通勤放空 · 会议瘦身 · 周末留白</p>
+          <button class="chip" id="copyLink">复制本页链接</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>社畜常见问题</h2>
+        <p>点击问题展开查看。这里收集了订阅者最常问的加班、通勤与情绪管理困惑。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">每天加班到很晚，还有可能恢复状态吗？<span class="ic">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">可以，但先不要追求“彻底恢复”。把目标降到今晚多睡二十分钟、少刷二十分钟手机，连续一周就会明显不同。可怜的社畜不需要一次翻盘，只需要一点点把主动权拿回来。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">通勤时间太长，能用来做什么？<span class="ic">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">不要强求自己利用每一分钟。可以固定做一件轻松的小事：听一首歌、看几页纸书、提早一站下车走十分钟。关键是这件事不为工作服务，只为你自己。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">下班后还要回工作群消息，怎么设边界？<span class="ic">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">先明确哪些事真的紧急，再把非紧急的消息改到第二天早上集中处理。可以提前和同事说明你的查看时段，坦诚沟通比默默忍受更有效。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">周末总是报复性熬夜，怎么办？<span class="ic">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">报复性熬夜往往源于“时间被占用”的感觉。周末白天试着做一件纯粹为自己做的事，晚上自然就不需要通过熬夜来证明自由。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这套方法适合哪些人？<span class="ic">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">适合长期处于加班、通勤压力中的职场打工人，也适合那些时常感到疲惫却说不清原因的人。方法轻、可中断，不需要额外请假或购买设备。</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>订阅《社畜情绪周报》</h2>
+          <p>每周日晚八点，一封不催你努力的信：一份加班减压清单、一个通勤小实验、一段真实投稿。可怜的社畜也值得被认真陪伴。</p>
+        </div>
+        <div>
+          <form class="form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅周报</button>
+          </form>
+          <p class="msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>可怜的社畜</h4>
+        <p>一个写给职场打工人的自愈品牌。从加班焦虑、通勤疲惫到工位生活，我们希望每个可怜的社畜都能在一天里找到属于自己的十分钟。</p>
+        <p>内容更新于 2026 年 12 月。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#situation">社畜现状观察</a></li>
+          <li><a href="#tools">自愈工具箱</a></li>
+          <li><a href="#method">自愈四步法</a></li>
+          <li><a href="#voices">社畜投稿</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与声明</h4>
+        <ul>
+          <li><a href="#join">订阅情绪周报</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li>投稿邮箱：hello@keshe.com</li>
+          <li>工作时间：周一至周五 10:00-18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 可怜的社畜 · 为职场打工人提供情绪陪伴</span>
+      <span>本页内容旨在提供轻松参考，不构成医疗建议</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞与收藏
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var num = parseInt(b.textContent, 10);
+      if(btn.classList.toggle('active')){
+        b.textContent = num + 1;
+        showToast('已点赞，谢谢你让更多社畜看到');
+      } else {
+        b.textContent = num - 1;
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('active')){
+        btn.textContent = '已收藏';
+        showToast('已收藏到你的自愈清单');
+      } else {
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  // 搜索与分类筛选
+  var grid = document.getElementById('toolGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim() === ''){
+      showToast('请输入关键词，如：午休、通勤');
+    }
+  });
+  searchInput.addEventListener('keyup', function(e){
+    applyFilter();
+    if(e.key === 'Enter'){ e.preventDefault(); }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给身边的社畜');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '请填写正确的邮箱地址，周报才能送到你手上。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功！每周日晚八点，我们不见不散。';
+    subEmail.value = '';
+    showToast('欢迎加入可怜的社畜周报');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
